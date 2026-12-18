@@ -1,10 +1,10 @@
 # Vida 2040 — kit for parents, teachers, and children
 
-[![Vida 2040](guia/assets/banner-en.jpg)](https://inematds.github.io/vida2040/guia/en/)
+[![Vida 2040](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-vida2040/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-📖 Guide **https://inematds.github.io/vida2040/guia/en/** · 🖨️ Printable sheets (in Portuguese) [`kit/imprimir/index.html`](kit/imprimir/index.html)
+📖 Guide **https://linnoff88-dev.github.io/arckhe-vida2040/guia/en/** · 🖨️ Printable sheets (in Portuguese) [`kit/imprimir/index.html`](kit/imprimir/index.html)
 
 ## What it is
 
@@ -38,17 +38,17 @@ The video’s “Tuesday in 2040” imagines one possible future.
 
 ## Where can I download it?
 
-The kit consists of printable sheets and is ready to use as-is. Everything is in the repository at **https://github.com/inematds/vida2040**.
-If you’re ready to print, open [the printable sheets](https://inematds.github.io/vida2040/kit/imprimir/).
+The kit consists of printable sheets and is ready to use as-is. Everything is in the repository at **https://github.com/linnoff88-dev/arckhe-vida2040**.
+If you’re ready to print, open [the printable sheets](https://linnoff88-dev.github.io/arckhe-vida2040/kit/imprimir/).
 
 ## Prompt to paste into an AI tool
 
-> Read the Vida 2040 kit at https://github.com/inematds/vida2040 (the README and the sheets in the kit folder). I’m a parent or caregiver, and my children are [enter ages here]. Use plain language and a calm tone. 1) Tell me which sheets to print first and why. 2) Make a plan for this week using the three habits (build before getting a grade, review every 18 months, and protect what makes us human), with a day and time for each. 3) Pick an age-appropriate mission for each child and tell me what I do and what my child does. For every AI activity, I’ll be right beside my child and we’ll use my account. Use only the figures from the kit’s FONTES.md and treat 2040 as one possible future.
+> Read the Vida 2040 kit at https://github.com/linnoff88-dev/arckhe-vida2040 (the README and the sheets in the kit folder). I’m a parent or caregiver, and my children are [enter ages here]. Use plain language and a calm tone. 1) Tell me which sheets to print first and why. 2) Make a plan for this week using the three habits (build before getting a grade, review every 18 months, and protect what makes us human), with a day and time for each. 3) Pick an age-appropriate mission for each child and tell me what I do and what my child does. For every AI activity, I’ll be right beside my child and we’ll use my account. Use only the figures from the kit’s FONTES.md and treat 2040 as one possible future.
 
 ## See also
-[superprofessores](https://github.com/inematds/SuperProf) (AI training for educators) ·
-[IAcao](https://github.com/inematds/IAcao) (educational RPG for 21st-century skills) ·
-[cinco-futuros](https://github.com/inematds/cinco-futuros) (an agenda for five possible AI futures).
+[superprofessores](https://github.com/linnoff88-dev/SuperProf) (AI training for educators) ·
+[IAcao](https://github.com/linnoff88-dev/IAcao) (educational RPG for 21st-century skills) ·
+[cinco-futuros](https://github.com/linnoff88-dev/cinco-futuros) (an agenda for five possible AI futures).
 
 ---
 
@@ -68,7 +68,7 @@ If you’re ready to print, open [the printable sheets](https://inematds.github.
 The kit is ready to use. To edit it, you only need Python 3 with its standard library.
 
 ```bash
-git clone https://github.com/inematds/vida2040 && cd vida2040
+git clone https://github.com/linnoff88-dev/arckhe-vida2040 && cd vida2040
 python3 tools/montar_impressao.py   # gera kit/imprimir/index.html (uma folha por página A4)
 python3 tools/checar.py             # suíte: 11 folhas, rodapé, termos proibidos, impressão → "OK n testes"
 ```
@@ -76,4 +76,4 @@ python3 tools/checar.py             # suíte: 11 folhas, rodapé, termos proibid
 The files are in `kit/pais/`, `kit/professores/`, `kit/criancas/` (Markdown sheets), `kit/imprimir/` (generated files), `tools/` (build script and test suite),
 and `guia/` (guide page in PT/EN/ES). Sources are listed in `FONTES.md`.
 
-Released under the MIT license. Free on [INEMA.CLUB](https://inema.club).
+Released under the MIT license. Free on [ARCKHÉ AI](https://arckhe).

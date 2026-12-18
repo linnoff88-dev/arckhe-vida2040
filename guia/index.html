@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-vida2040/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vida 2040 — prepare seu filho para 2040: a casa e a escola, esta semana, sem medo</title>
 <meta name="description" content="Menos diploma, menos escritório, menos aposentadoria de um degrau só. O kit Vida 2040 ajuda pais e professores a preparar as crianças sem medo. Grátis.">
 <meta property="og:title" content="Vida 2040: prepare seu filho para 2040, sem medo">
-<meta property="og:description" content="Kit para pais, professores e crianças, para imprimir e usar esta semana. Grátis no inema.club.">
-<meta property="og:image" content="https://inematds.github.io/vida2040/guia/assets/banner.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/vida2040/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/vida2040/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/vida2040/guia/es/">
+<meta property="og:description" content="Kit para pais, professores e crianças, para imprimir e usar esta semana. Grátis no arckhe.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-vida2040/guia/assets/banner.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-vida2040/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-vida2040/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-vida2040/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -18,18 +19,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -54,7 +55,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -67,11 +68,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -240,7 +241,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -304,9 +305,7 @@
   <span class="marca">
     <a class="logo" href="#top">🧒 Vida 2040</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Seções"><a href="#jeitos">3 movimentos</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a><a href="#prova">Medido</a></nav>
   <span class="lang" aria-label="Idioma"><a class="on" aria-current="true" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
@@ -362,15 +361,15 @@
 <article class="pub"><img alt="Mãe e filha olhando juntas um plano impresso na mesa da cozinha" class="quem-img" height="507" loading="lazy" src="assets/quem-pais.jpg" width="760"/>
 <h3>Você é mãe, pai ou responsável</h3>
 <p>Leu sobre "o fim do diploma" e ficou com um nó no estômago. Quer saber o que fazer em casa, nesta semana, sem virar especialista em IA.</p>
-<p class="usa">Usa: <a href="https://github.com/inematds/vida2040/blob/main/kit/pais/01-plano-da-familia-2040.md" target="_blank" rel="noopener">Plano da Família</a> · <a href="https://github.com/inematds/vida2040/blob/main/kit/pais/02-revisao-18-meses.md" target="_blank" rel="noopener">Revisão 18 meses</a> · <a href="https://github.com/inematds/vida2040/blob/main/kit/pais/03-combinados-do-humano.md" target="_blank" rel="noopener">Combinados do Humano</a> · <a href="https://github.com/inematds/vida2040/blob/main/kit/pais/04-conversa-com-o-filho.md" target="_blank" rel="noopener">A conversa</a></p></article>
+<p class="usa">Usa: <a href="https://github.com/linnoff88-dev/arckhe-vida2040/blob/main/kit/pais/01-plano-da-familia-2040.md" target="_blank" rel="noopener">Plano da Família</a> · <a href="https://github.com/linnoff88-dev/arckhe-vida2040/blob/main/kit/pais/02-revisao-18-meses.md" target="_blank" rel="noopener">Revisão 18 meses</a> · <a href="https://github.com/linnoff88-dev/arckhe-vida2040/blob/main/kit/pais/03-combinados-do-humano.md" target="_blank" rel="noopener">Combinados do Humano</a> · <a href="https://github.com/linnoff88-dev/arckhe-vida2040/blob/main/kit/pais/04-conversa-com-o-filho.md" target="_blank" rel="noopener">A conversa</a></p></article>
 <article class="pub"><img alt="Professora em sala de aula com alunos montando uma maquete" class="quem-img" height="507" loading="lazy" src="assets/quem-professor.jpg" width="760"/>
 <h3>Você dá aula (ou o professor do seu filho topa)</h3>
 <p>Quer trocar parte da decoreba por um problema real, com a IA como ferramenta e você no comando. Leve as folhas para a escola.</p>
-<p class="usa">Usa: <a href="https://github.com/inematds/vida2040/blob/main/kit/professores/01-projeto-de-6-semanas.md" target="_blank" rel="noopener">Projeto de 6 Semanas</a> · <a href="https://github.com/inematds/vida2040/blob/main/kit/professores/02-portfolio-no-lugar-da-prova.md" target="_blank" rel="noopener">Portfólio</a> · <a href="https://github.com/inematds/vida2040/blob/main/kit/professores/03-rubrica-habilidades-humanas.md" target="_blank" rel="noopener">Rubrica</a> · <a href="https://github.com/inematds/vida2040/blob/main/kit/professores/04-ia-na-sala.md" target="_blank" rel="noopener">IA na sala</a></p></article>
+<p class="usa">Usa: <a href="https://github.com/linnoff88-dev/arckhe-vida2040/blob/main/kit/professores/01-projeto-de-6-semanas.md" target="_blank" rel="noopener">Projeto de 6 Semanas</a> · <a href="https://github.com/linnoff88-dev/arckhe-vida2040/blob/main/kit/professores/02-portfolio-no-lugar-da-prova.md" target="_blank" rel="noopener">Portfólio</a> · <a href="https://github.com/linnoff88-dev/arckhe-vida2040/blob/main/kit/professores/03-rubrica-habilidades-humanas.md" target="_blank" rel="noopener">Rubrica</a> · <a href="https://github.com/linnoff88-dev/arckhe-vida2040/blob/main/kit/professores/04-ia-na-sala.md" target="_blank" rel="noopener">IA na sala</a></p></article>
 <article class="pub"><img alt="Pai ao lado do filho, que mostra um robô de papelão que construiu" class="quem-img" height="507" loading="lazy" src="assets/quem-crianca.jpg" width="760"/>
 <h3>Você quer fazer junto com a criança</h3>
 <p>Uma missão no fim de semana, de 4 a 15 anos: a criança decide e constrói; você ajuda e, quando houver IA, ela fica na sua conta, com você ao lado.</p>
-<p class="usa">Usa: <a href="https://github.com/inematds/vida2040/blob/main/kit/criancas/01-missoes-por-idade.md" target="_blank" rel="noopener">Missões por idade</a> · <a href="https://github.com/inematds/vida2040/blob/main/kit/criancas/02-meu-portfolio.md" target="_blank" rel="noopener">Meu Portfólio</a> · <a href="https://github.com/inematds/vida2040/blob/main/kit/criancas/03-cartoes-superpoderes-humanos.md" target="_blank" rel="noopener">Superpoderes</a></p></article>
+<p class="usa">Usa: <a href="https://github.com/linnoff88-dev/arckhe-vida2040/blob/main/kit/criancas/01-missoes-por-idade.md" target="_blank" rel="noopener">Missões por idade</a> · <a href="https://github.com/linnoff88-dev/arckhe-vida2040/blob/main/kit/criancas/02-meu-portfolio.md" target="_blank" rel="noopener">Meu Portfólio</a> · <a href="https://github.com/linnoff88-dev/arckhe-vida2040/blob/main/kit/criancas/03-cartoes-superpoderes-humanos.md" target="_blank" rel="noopener">Superpoderes</a></p></article>
 </div>
 </div></section>
 
@@ -558,13 +557,13 @@
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar o pedido</span></button>
 </div>
-<pre id="pedidoTxt">Leia o kit Vida 2040 em https://github.com/inematds/vida2040 (o README e as folhas da pasta kit). Eu sou mãe/pai/responsável e meus filhos têm estas idades: [escreva aqui]. Em linguagem simples e sem me assustar: 1) me diga quais folhas eu imprimo primeiro e por quê; 2) monte o meu plano desta semana com os três movimentos (construir antes de ter nota, revisão a cada 18 meses, proteger o humano), com dia e horário; 3) escolha uma missão para cada filho, pela idade, e me diga o que eu faço e o que a criança faz. Toda atividade com IA é comigo ao lado, na minha conta. Use só os números que estão no FONTES.md do kit e lembre que 2040 é um cenário, não uma previsão.</pre>
+<pre id="pedidoTxt">Leia o kit Vida 2040 em https://github.com/linnoff88-dev/arckhe-vida2040 (o README e as folhas da pasta kit). Eu sou mãe/pai/responsável e meus filhos têm estas idades: [escreva aqui]. Em linguagem simples e sem me assustar: 1) me diga quais folhas eu imprimo primeiro e por quê; 2) monte o meu plano desta semana com os três movimentos (construir antes de ter nota, revisão a cada 18 meses, proteger o humano), com dia e horário; 3) escolha uma missão para cada filho, pela idade, e me diga o que eu faço e o que a criança faz. Toda atividade com IA é comigo ao lado, na minha conta. Use só os números que estão no FONTES.md do kit e lembre que 2040 é um cenário, não uma previsão.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
 <div class="bloco"><h3>Quer só imprimir?</h3><p class="mut">As 11 folhas estão numa página só, pronta para imprimir ou salvar em PDF: <a href="../kit/imprimir/index.html" target="_blank" rel="noopener">abrir as folhas</a>.</p></div>
-<div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador: é um kit de folhas. Tudo fica no repositório <a href="https://github.com/inematds/vida2040" target="_blank" rel="noopener">github.com/inematds/vida2040</a>.</p></div>
-<div class="bloco"><h3>É técnico?</h3><p class="mut">Não. Quem quiser mexer nas folhas acha como montar e conferir no <a href="https://github.com/inematds/vida2040/blob/main/README.md" target="_blank" rel="noopener">README</a>.</p></div>
+<div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador: é um kit de folhas. Tudo fica no repositório <a href="https://github.com/linnoff88-dev/arckhe-vida2040" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-vida2040</a>.</p></div>
+<div class="bloco"><h3>É técnico?</h3><p class="mut">Não. Quem quiser mexer nas folhas acha como montar e conferir no <a href="https://github.com/linnoff88-dev/arckhe-vida2040/blob/main/README.md" target="_blank" rel="noopener">README</a>.</p></div>
 </div>
 </div></div></section>
 
@@ -584,7 +583,7 @@
 <div class="numero"><b>52 em 100</b><span>em 2050, haverá 52 pessoas com 65 anos ou mais para cada 100 de 20 a 64 anos nos países da OCDE (33 em 2025).</span></div>
 <div class="numero"><b>2041</b><span>o ano em que a população do Brasil para de crescer, pela projeção do IBGE (revisão 2024).</span></div>
 </div>
-<p class="sub" style="font-size:.93rem">Fontes completas, com links e data de conferência (17/12/2026): <a href="https://github.com/inematds/vida2040/blob/main/FONTES.md" target="_blank" rel="noopener">FONTES.md</a>. As 11 folhas passam por uma conferência automática (folhas, rodapé, termos proibidos, versão de impressão): 103 testes passando.</p>
+<p class="sub" style="font-size:.93rem">Fontes completas, com links e data de conferência (17/12/2026): <a href="https://github.com/linnoff88-dev/arckhe-vida2040/blob/main/FONTES.md" target="_blank" rel="noopener">FONTES.md</a>. As 11 folhas passam por uma conferência automática (folhas, rodapé, termos proibidos, versão de impressão): 103 testes passando.</p>
 </div></section>
 
 <section id="perguntas"><div class="wrap"><div class="col">
@@ -596,25 +595,25 @@
 <details><summary>Meu filho tem 3 anos. Já serve?</summary><p>Serve para você: o Plano da Família, os Combinados do Humano e a revisão de 18 meses valem desde já. As missões começam aos 4 anos.</p></details>
 <details><summary>Por que 18 meses?</summary><p>É a nossa regra prática, não um dado científico. As ferramentas mudam rápido; um ano e meio dá tempo de ver o que mudou sem deixar passar demais.</p></details>
 <details><summary>A escola do meu filho não usa nada disso. E agora?</summary><p>Leve a folha do Projeto de 6 Semanas e a do Portfólio ao professor ou à coordenação. Ninguém precisa abolir a prova: o portfólio começa ao lado dela.</p></details>
-<details><summary>E a parte de fazer com a criança?</summary><p>Está no <a href="https://inematds.github.io/projeto2040/guia/" target="_blank" rel="noopener">Projeto 2040</a>: a visão de 2040 em imagens e 7 desafios de mundo real, IA e robótica para a criança fazer com um adulto, do papel ao primeiro robô.</p></details>
+<details><summary>E a parte de fazer com a criança?</summary><p>Está no <a href="https://linnoff88-dev.github.io/arckhe-vida2040/guia/" target="_blank" rel="noopener">Projeto 2040</a>: a visão de 2040 em imagens e 7 desafios de mundo real, IA e robótica para a criança fazer com um adulto, do papel ao primeiro robô.</p></details>
 <details><summary>Isso quer dizer que faculdade não vale mais?</summary><p>Não. A aposta do kit é que o diploma pesa menos como prova do que você sabe e continua valendo como prova de com quem você aprendeu e se relacionou. O portfólio soma, não substitui.</p></details>
 </div>
 </div></div></section>
 
 <section class="fecho"><div class="wrap">
 <h2>O que o seu filho vai construir esta semana?</h2>
-<p>O kit Vida 2040 é grátis no inema.club, direto na internet.</p>
+<p>O kit Vida 2040 é grátis no arckhe, direto na internet.</p>
 <div class="cta"><a class="btn" href="#comecar">Copiar o pedido e começar</a></div>
-<p class="tresv"><a href="../kit/imprimir/index.html" target="_blank" rel="noopener">As folhas para imprimir</a><a href="https://github.com/inematds/vida2040" target="_blank" rel="noopener">O kit no GitHub</a><a href="https://github.com/inematds/vida2040/blob/main/FONTES.md" target="_blank" rel="noopener">As fontes</a></p>
+<p class="tresv"><a href="../kit/imprimir/index.html" target="_blank" rel="noopener">As folhas para imprimir</a><a href="https://github.com/linnoff88-dev/arckhe-vida2040" target="_blank" rel="noopener">O kit no GitHub</a><a href="https://github.com/linnoff88-dev/arckhe-vida2040/blob/main/FONTES.md" target="_blank" rel="noopener">As fontes</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Rodapé">
-    <span>Vida 2040 · kit do INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/vida2040" target="_blank" rel="noopener">GitHub</a>
+    <span>Vida 2040 · kit do ARCKHÉ AI</span>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-vida2040" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

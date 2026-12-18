@@ -29,4 +29,4 @@
 - [ ] Mostrei para alguém de fora da casa.
 
 ---
-Kit Vida 2040 · grátis no INEMA.CLUB · https://inematds.github.io/vida2040/guia/
+Kit Vida 2040 · grátis no ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-vida2040/guia/

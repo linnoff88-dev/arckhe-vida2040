@@ -27,4 +27,4 @@ Cada item tem 4 partes (uma página, ou um slide):
 - [ ] Como o portfólio conversa com a nota do boletim?
 
 ---
-Kit Vida 2040 · grátis no INEMA.CLUB · https://inematds.github.io/vida2040/guia/
+Kit Vida 2040 · grátis no ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-vida2040/guia/

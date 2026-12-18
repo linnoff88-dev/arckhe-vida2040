@@ -12,7 +12,7 @@ FOLHAS = {
     "criancas": ["01-missoes-por-idade", "02-meu-portfolio", "03-cartoes-superpoderes-humanos"],
 }
 PROIBIDO = [r"40\s*(a|-|–)\s*60\s*%", r"MIT\b", r"Stanford", r"neurocientist", r"viver até 100", r"garante"]
-RODAPE = "https://inematds.github.io/vida2040/guia/"
+RODAPE = "https://linnoff88-dev.github.io/arckhe-vida2040/guia/"
 falhas, n = [], 0
 
 

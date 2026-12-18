@@ -98,10 +98,10 @@ th{{background:#f5e6c8}} .nota{{background:#faf4e6;border-left:4px solid #E2A23B
 </style></head><body>
 <section class="capa"><h1>Kit Vida 2040</h1>
 <p>Folhas para pais, professores e crianças se prepararem para o mundo de 2040, quando quem nasceu em 2026 terá 14 anos.</p>
-<p class="naoimprime"><button onclick="window.print()">🖨️ Imprimir tudo</button> · Guia: <a href="https://inematds.github.io/vida2040/guia/">inematds.github.io/vida2040/guia</a></p>
+<p class="naoimprime"><button onclick="window.print()">🖨️ Imprimir tudo</button> · Guia: <a href="https://linnoff88-dev.github.io/arckhe-vida2040/guia/">https://linnoff88-dev.github.io/arckhe-vida2040/guia</a></p>
 {''.join(indice)}</section>
 {''.join(partes)}
-<p class="naoimprime">Kit Vida 2040 · grátis no <a href="https://inema.club">INEMA.CLUB</a></p>
+<p class="naoimprime">Kit Vida 2040 · grátis no <a href="https://arckhe">ARCKHÉ AI</a></p>
 </body></html>
 """
     destino = RAIZ / "kit" / "imprimir" / "index.html"

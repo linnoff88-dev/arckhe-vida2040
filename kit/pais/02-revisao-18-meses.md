@@ -33,4 +33,4 @@ na maioria dos países, e o IBGE projeta que o Brasil para de crescer em 2041 e 
 - Uma pessoa de verdade que pode ensinar isso a ela: ______________________
 
 ---
-Kit Vida 2040 · grátis no INEMA.CLUB · https://inematds.github.io/vida2040/guia/
+Kit Vida 2040 · grátis no ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-vida2040/guia/

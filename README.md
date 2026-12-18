@@ -1,10 +1,10 @@
 # Vida 2040 — kit para pais, professores e crianças
 
-[![Vida 2040](guia/assets/banner.jpg)](https://inematds.github.io/vida2040/guia/)
+[![Vida 2040](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-vida2040/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-📖 Guia: **https://inematds.github.io/vida2040/guia/** · 🖨️ Folhas para imprimir: [`kit/imprimir/index.html`](kit/imprimir/index.html)
+📖 Guia: **https://linnoff88-dev.github.io/arckhe-vida2040/guia/** · 🖨️ Folhas para imprimir: [`kit/imprimir/index.html`](kit/imprimir/index.html)
 
 ## O que é
 
@@ -38,17 +38,17 @@ A "terça-feira de 2040" do vídeo é um cenário, não uma previsão.
 
 ## Onde baixar?
 
-Não há instalador: é um kit de folhas. Tudo fica no repositório **https://github.com/inematds/vida2040**.
-Para só imprimir, abra [as folhas para imprimir](https://inematds.github.io/vida2040/kit/imprimir/).
+Não há instalador: é um kit de folhas. Tudo fica no repositório **https://github.com/linnoff88-dev/arckhe-vida2040**.
+Para só imprimir, abra [as folhas para imprimir](https://linnoff88-dev.github.io/arckhe-vida2040/kit/imprimir/).
 
 ## Pedido para colar na IA
 
-> Leia o kit Vida 2040 em https://github.com/inematds/vida2040 (o README e as folhas da pasta kit). Eu sou mãe/pai/responsável e meus filhos têm estas idades: [escreva aqui]. Em linguagem simples e sem me assustar: 1) me diga quais folhas eu imprimo primeiro e por quê; 2) monte o meu plano desta semana com os três movimentos (construir antes de ter nota, revisão a cada 18 meses, proteger o humano), com dia e horário; 3) escolha uma missão para cada filho, pela idade, e me diga o que eu faço e o que a criança faz. Toda atividade com IA é comigo ao lado, na minha conta. Use só os números que estão no FONTES.md do kit e lembre que 2040 é um cenário, não uma previsão.
+> Leia o kit Vida 2040 em https://github.com/linnoff88-dev/arckhe-vida2040 (o README e as folhas da pasta kit). Eu sou mãe/pai/responsável e meus filhos têm estas idades: [escreva aqui]. Em linguagem simples e sem me assustar: 1) me diga quais folhas eu imprimo primeiro e por quê; 2) monte o meu plano desta semana com os três movimentos (construir antes de ter nota, revisão a cada 18 meses, proteger o humano), com dia e horário; 3) escolha uma missão para cada filho, pela idade, e me diga o que eu faço e o que a criança faz. Toda atividade com IA é comigo ao lado, na minha conta. Use só os números que estão no FONTES.md do kit e lembre que 2040 é um cenário, não uma previsão.
 
 ## Veja também
-[superprofessores](https://github.com/inematds/SuperProf) (formação em IA para educadores) ·
-[IAcao](https://github.com/inematds/IAcao) (RPG educacional de competências do século XXI) ·
-[cinco-futuros](https://github.com/inematds/cinco-futuros) (agenda para os 5 futuros da IA).
+[superprofessores](https://github.com/linnoff88-dev/SuperProf) (formação em IA para educadores) ·
+[IAcao](https://github.com/linnoff88-dev/IAcao) (RPG educacional de competências do século XXI) ·
+[cinco-futuros](https://github.com/linnoff88-dev/cinco-futuros) (agenda para os 5 futuros da IA).
 
 ---
 
@@ -68,7 +68,7 @@ Para só imprimir, abra [as folhas para imprimir](https://inematds.github.io/vid
 Nada para instalar. Requisito para mexer no kit: Python 3 (só biblioteca padrão).
 
 ```bash
-git clone https://github.com/inematds/vida2040 && cd vida2040
+git clone https://github.com/linnoff88-dev/arckhe-vida2040 && cd vida2040
 python3 tools/montar_impressao.py   # gera kit/imprimir/index.html (uma folha por página A4)
 python3 tools/checar.py             # suíte: 11 folhas, rodapé, termos proibidos, impressão → "OK n testes"
 ```
@@ -76,4 +76,4 @@ python3 tools/checar.py             # suíte: 11 folhas, rodapé, termos proibid
 Arquivos: `kit/pais/`, `kit/professores/`, `kit/criancas/` (as folhas em Markdown), `kit/imprimir/` (gerado), `tools/` (montador e suíte),
 `guia/` (página do guia, PT/EN/ES), `FONTES.md`.
 
-Licença: MIT. Grátis no [INEMA.CLUB](https://inema.club).
+Licença: MIT. Grátis no [ARCKHÉ AI](https://arckhe).

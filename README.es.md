@@ -1,10 +1,10 @@
 # Vida 2040 — kit para padres, docentes y niños
 
-[![Vida 2040](guia/assets/banner-es.jpg)](https://inematds.github.io/vida2040/guia/es/)
+[![Vida 2040](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-vida2040/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-📖 Guía: **https://inematds.github.io/vida2040/guia/es/** · 🖨️ Hojas para imprimir (en portugués): [`kit/imprimir/index.html`](kit/imprimir/index.html)
+📖 Guía: **https://linnoff88-dev.github.io/arckhe-vida2040/guia/es/** · 🖨️ Hojas para imprimir (en portugués): [`kit/imprimir/index.html`](kit/imprimir/index.html)
 
 ## Qué es
 
@@ -38,17 +38,17 @@ El «martes de 2040» del video presenta un escenario posible.
 
 ## ¿Dónde descargarlo?
 
-El kit viene en hojas listas para usar, sin necesidad de instalar nada. Todo está en el repositorio **https://github.com/inematds/vida2040**.
-Si solo quieres imprimir, abre [las hojas para imprimir](https://inematds.github.io/vida2040/kit/imprimir/).
+El kit viene en hojas listas para usar, sin necesidad de instalar nada. Todo está en el repositorio **https://github.com/linnoff88-dev/arckhe-vida2040**.
+Si solo quieres imprimir, abre [las hojas para imprimir](https://linnoff88-dev.github.io/arckhe-vida2040/kit/imprimir/).
 
 ## Texto para pegar en la IA
 
-> Lee el kit Vida 2040 en https://github.com/inematds/vida2040 (el README y las hojas de la carpeta kit). Soy mamá, papá o cuidador y mis hijos tienen estas edades: [escribe aquí]. Usa un lenguaje sencillo y tranquilo. 1) Dime qué hojas imprimo primero y por qué. 2) Arma mi plan de esta semana con las tres acciones (crear antes de recibir una calificación, revisar cada 18 meses y proteger lo humano), con día y hora. 3) Elige una misión para cada hijo según su edad y dime qué hago yo y qué hace el niño. Toda actividad con IA se hace conmigo al lado y desde mi cuenta. Usa solo las cifras del archivo FONTES.md del kit y recuerda que 2040 se plantea como un escenario posible.
+> Lee el kit Vida 2040 en https://github.com/linnoff88-dev/arckhe-vida2040 (el README y las hojas de la carpeta kit). Soy mamá, papá o cuidador y mis hijos tienen estas edades: [escribe aquí]. Usa un lenguaje sencillo y tranquilo. 1) Dime qué hojas imprimo primero y por qué. 2) Arma mi plan de esta semana con las tres acciones (crear antes de recibir una calificación, revisar cada 18 meses y proteger lo humano), con día y hora. 3) Elige una misión para cada hijo según su edad y dime qué hago yo y qué hace el niño. Toda actividad con IA se hace conmigo al lado y desde mi cuenta. Usa solo las cifras del archivo FONTES.md del kit y recuerda que 2040 se plantea como un escenario posible.
 
 ## Consulta también
-[superprofessores](https://github.com/inematds/SuperProf) (formación en IA para educadores) ·
-[IAcao](https://github.com/inematds/IAcao) (juego de rol educativo sobre competencias del siglo XXI) ·
-[cinco-futuros](https://github.com/inematds/cinco-futuros) (agenda para los 5 futuros de la IA).
+[superprofessores](https://github.com/linnoff88-dev/SuperProf) (formación en IA para educadores) ·
+[IAcao](https://github.com/linnoff88-dev/IAcao) (juego de rol educativo sobre competencias del siglo XXI) ·
+[cinco-futuros](https://github.com/linnoff88-dev/cinco-futuros) (agenda para los 5 futuros de la IA).
 
 ---
 
@@ -68,7 +68,7 @@ Si solo quieres imprimir, abre [las hojas para imprimir](https://inematds.github
 El kit se usa sin instalar nada. Para modificarlo, solo necesitas Python 3 con su biblioteca estándar.
 
 ```bash
-git clone https://github.com/inematds/vida2040 && cd vida2040
+git clone https://github.com/linnoff88-dev/arckhe-vida2040 && cd vida2040
 python3 tools/montar_impressao.py   # gera kit/imprimir/index.html (uma folha por página A4)
 python3 tools/checar.py             # suíte: 11 folhas, rodapé, termos proibidos, impressão → "OK n testes"
 ```
@@ -76,4 +76,4 @@ python3 tools/checar.py             # suíte: 11 folhas, rodapé, termos proibid
 Archivos del proyecto: `kit/pais/`, `kit/professores/`, `kit/criancas/` (hojas en Markdown), `kit/imprimir/` (versión generada), `tools/` (generador y conjunto de pruebas),
 `guia/` (página de la guía en PT/EN/ES), `FONTES.md`.
 
-Licencia MIT. Gratis en [INEMA.CLUB](https://inema.club).
+Licencia MIT. Gratis en [ARCKHÉ AI](https://arckhe).

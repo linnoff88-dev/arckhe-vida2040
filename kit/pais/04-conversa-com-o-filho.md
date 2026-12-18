@@ -32,4 +32,4 @@ Escolha um momento sem tela (no carro, no jantar, numa caminhada). Fale pouco, p
 - "Errar faz parte de construir."
 
 ---
-Kit Vida 2040 · grátis no INEMA.CLUB · https://inematds.github.io/vida2040/guia/
+Kit Vida 2040 · grátis no ARCKHÉ AI · https://linnoff88-dev.github.io/arckhe-vida2040/guia/
